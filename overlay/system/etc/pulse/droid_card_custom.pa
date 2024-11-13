@@ -1,2 +1,2 @@
 ### Load Pulseaudio Droid module built for API 30
-load-module module-droid-card-30 output_deep_buffer=false hw_volume=false rate=48000
+load-module module-droid-card-30 output_deep_buffer=false voice_virtual_stream=true hw_volume=true rate=48000
