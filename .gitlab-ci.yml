@@ -1,12 +1,11 @@
-image: ubuntu:20.04
+image: ubuntu:22.04
 
 stable-flashable:
   stage: deploy
-  tags: [ "ubports" ]
   script:
     - apt update
     - apt install -y build-essential clang git img2simg jq sudo unzip wget xz-utils zlib1g-dev
-    - git clone https://gitlab.com/ubports/community-ports/halium-generic-adaptation-build-tools build
+    - git clone https://gitlab.com/ubports/community-ports/halium-generic-adaptation-build-tools.git build
     - DEVICE="vidofnir_esim"
     - ./build/fetch-and-prepare-latest-ota.sh "20.04/arm64/android9plus/stable" "$DEVICE" ota
     - mkdir -p out
