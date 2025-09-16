@@ -1,2 +1,4 @@
+# Use Mali GLES directly instead of hacky/semi-broken MediaTek MEOW wrapper
+ro.hardware.egl=mali
 # urfkill expects this
 wifi.interface=wlan0
